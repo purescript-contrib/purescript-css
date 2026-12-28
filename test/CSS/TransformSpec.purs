@@ -3,7 +3,7 @@ module CSS.TransformSpec where
 import Prelude
 
 import CSS.Common (inherit, initial, none, unset)
-import CSS.Transform (transform)
+import CSS.Transform (matrix, transform)
 import Common (shouldRenderFrom)
 import Control.Monad.Reader.Class (class MonadReader)
 import Data.Traversable (traverse_)
@@ -23,3 +23,5 @@ spec = do
         , "initial" /\ initial
         , "unset" /\ unset
         ]
+    describe "Matrix" $
+      testTransform ("matrix(1.0, 0.0, 0.0, 1.0, 30.0, 40.0)" /\ matrix 1.0 0.0 0.0 1.0 30.0 40.0)

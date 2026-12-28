@@ -10,6 +10,7 @@ New features:
 - Add `None`, `Inherit`, `Initial`, and `Unset` instances for `Transformation` (#169 by @jibranshaikh0)
 
 Bugfixes:
+- Render `matrix` as the CSS `matrix` function instead of `matrix3d` (#170 by @zerafachris)
 
 Other improvements:
 
