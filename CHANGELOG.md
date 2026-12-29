@@ -7,12 +7,15 @@ Notable changes to this project are documented in this file. The format is based
 Breaking changes:
 
 New features:
-- Add `None`, `Inherit`, `Initial`, and `Unset` instances for `Transformation` (#169 by @jibranshaikh0)
+
+Bugfixes:
+
+Other improvements:
+
+## [v6.1.2](https://github.com/purescript-contrib/purescript-css/releases/tag/v6.1.2) - 2026-12-29
 
 Bugfixes:
 - Render `matrix` as the CSS `matrix` function instead of `matrix3d` (#170 by @zerafachris)
-
-Other improvements:
 
 ## [v6.1.1](https://github.com/purescript-contrib/purescript-css/releases/tag/v6.1.1) - 2026-11-10
 
