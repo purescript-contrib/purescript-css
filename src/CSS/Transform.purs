@@ -92,7 +92,7 @@ perspective :: Number -> Transformation
 perspective p = Transformation $ fromString "perspective(" <> value p <> fromString ")"
 
 matrix :: Number -> Number -> Number -> Number -> Number -> Number -> Transformation
-matrix u v w x y z = Transformation $ fromString "matrix3d(" <> value [ u, v, w, x, y, z ] <> fromString ")"
+matrix u v w x y z = Transformation $ fromString "matrix(" <> value [ u, v, w, x, y, z ] <> fromString ")"
 
 matrix3d
   :: Number
